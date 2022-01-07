@@ -40,6 +40,7 @@ The functions in this file are:
 ### Game 
 This class is our main class for the game, and he operates as our Model part of the MVC design pattern. </br>
 In this class, we hold the graph that we do all the calculations on and also the list of pokemon currently in the game. </br>
+
 It has one main function - setPokemonsEdges, this function goes on every pokemon in the list we have and sets each edge from None to the correct one in the graph, using the StraightLineFormula class.
 
 ----------------
