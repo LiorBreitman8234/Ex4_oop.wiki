@@ -28,8 +28,9 @@ We took the graph implementation from our previous assignment, so you can read a
 
 `results.csv` - CSV file we created for the results of our project for each level. 
 
-# Classes and files we added for this particular assignment:
 ***
+**Classes and files we added for this particular assignment:**
+
 ### Pokemon 
 This class represents a pokemon that we get from the server 
 
@@ -81,7 +82,7 @@ The function in this file are:
 * my_scale - this function decorates the scale with the values it gets.
 
 In the rest of the file, we build the display screen and use the algorithm we built to display the game. 
-----------------
+
 ### client
 This class is the class we use to communicate with the server.
 
