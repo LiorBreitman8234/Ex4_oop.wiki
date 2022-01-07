@@ -1,17 +1,38 @@
 We took the graph implementation from our previous assignment, so you can read about it [here](https://github.com/TaliaSeada/Ex3_OOP/wiki/Classes-and-implementation)
 
-The structure of our projects:
-1. Client - the directory of our new classes and files. </br>
-&emsp; * pictures - the directory of the pictures we used for this project.  </br>
-&emsp; * tests - the directory of the project's tests. </br>
-&emsp; * rest of the project's files.  </br>
+**The structure of our projects:** 
 
-2. implementation - the directory of our last assignment implementation.
+`Client` - the directory of our new classes and files. 
+1. pictures - the directory of the pictures we used for this project.  
+2. tests - the directory of the project's tests. 
+3. Project's files:
+> Algorithm 
+
+> client
+
+> Game
+
+> GUI
+
+> Pokemon
+
+> StraghtLineFormula
+
+`data` - the graphs json files. 
+
+`implementation` - the directory of our last assignment implementation.
+1. tests - the directory of the previous project's tests. 
+2. rest of the previous project's files. 
+
+`Ex4_Server_v0.0.jar` - jar file of the server (received as part of the project).
+
+`results.csv` - CSV file we created for the results of our project for each level. 
 
 These are the classes and files we added for this particular assignment:
 ------------
-### Pokemon </br>
-This class represents a pokemon that we get from the server </br>
+### Pokemon 
+This class represents a pokemon that we get from the server 
+
 It has the following fields:
 * id - to know which number of pokemon it is
 * value - to know the value of the pokemon
