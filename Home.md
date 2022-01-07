@@ -1,4 +1,4 @@
-Welcome to the Ex4_oop wiki!
+Welcome to the Pokemon Game wiki! </br>
 Collaberators: </br>
 * Lior Breitman: 212733257 </br>
 * Talia Seada: 211551601 </br>
