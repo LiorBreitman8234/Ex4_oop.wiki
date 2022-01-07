@@ -31,7 +31,22 @@ Next, we have the POKEMONS, represented by pictures of pokemons, for example:
 
 ![stop](https://github.com/LiorBreitman8234/Ex4_oop/blob/master/Client/picturs/stop.png)
 
+# Some game pictures:
+## Leve 3:
 
+![3](https://github.com/LiorBreitman8234/Ex4_oop/blob/master/Client/picturs/level%203.png)
+
+## Leve 9:
+
+![9](https://github.com/LiorBreitman8234/Ex4_oop/blob/master/Client/picturs/level%209.png)
+
+## Leve 11:
+
+![11](https://github.com/LiorBreitman8234/Ex4_oop/blob/master/Client/picturs/level%2011.png)
+
+## Leve 14:
+
+![14](https://github.com/LiorBreitman8234/Ex4_oop/blob/master/Client/picturs/level%2014.png)
 
 
 
