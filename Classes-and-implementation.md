@@ -28,8 +28,8 @@ We took the graph implementation from our previous assignment, so you can read a
 
 `results.csv` - CSV file we created for the results of our project for each level. 
 
-These are the classes and files we added for this particular assignment:
-------------
+# Classes and files we added for this particular assignment:
+***
 ### Pokemon 
 This class represents a pokemon that we get from the server 
 
