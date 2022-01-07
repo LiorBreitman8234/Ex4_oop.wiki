@@ -1,13 +1,21 @@
 We took the graph implementation from our previous assignment, so you can read about it [here](https://github.com/TaliaSeada/Ex3_OOP/wiki/Classes-and-implementation)
 
-These are the classes we added for this particular assignment:
+The structure of our projects:
+1. Client - the directory of our new classes and files. </br>
+&emsp; * pictures - the directory of the pictures we used for this project.  </br>
+&emsp; * tests - the directory of the project's tests. </br>
+&emsp; * rest of the project's files.  </br>
+
+2. implementation - the directory of our last assignment implementation.
+
+These are the classes and files we added for this particular assignment:
 ------------
 ### Pokemon </br>
 This class represents a pokemon that we get from the server </br>
 It has the following fields:
 * id - to know which number of pokemon it is
 * value - to know the value of the pokemon
-* type - to know on which kind of edge the pokemon is on (-1 is src < dest, 1 if src > dest)
+* type - to know on which kind of edge the pokemon is on (-1 if src < dest, 1 if src > dest)
 * pos - the geometric location of the pokemon
 * on - the edge that the pokemon is on
 * agentAssigned - which agent got assigned to this pokemon (only relevant for more than one agent)
@@ -18,15 +26,15 @@ We also implemented our own __eq__ to compare between pokemon
 ### StraightLineFormula
 We use this class to represent the straight line of each edge </br>.
 The class has the following fields:
-* slope - the slope of the line
+* slope - the slope of the formula
 * b_of_formula - the b in the equation y = mx + b 
 
-It starts as an empty class and then when you call the function StraightLineFormula with two points it changes to represent the straight line between those two points. </br>
-It also has another function called onEdge that gets a point and checks if the point is on this straight line, with an accuracy of 10 digits after the decimal point. We use this function to see on which edge every pokemon is. </br>
+It starts as an empty class and then when we call the function StraightLineFormula() with two points it changes to represent the straight line between those two points. </br>
+It also has another function called onEdge() that gets a point and checks if the point is on this straight line, with an accuracy of 10 digits after the decimal point. We use this function to see on which edge every pokemon is. </br>
 
 ------------------
 ### Algorithm
-This file is our controller file as part of the MVC design pattern. </br>
+This file is our Controller file as part of the MVC design pattern. </br>
 In this file, we only get data from the client and return the right output so we can continue with our game. </br>
 The functions in this file are:
 * getGraphFromClient - get the info string from the client and return the graph that we need to load
@@ -38,9 +46,15 @@ The functions in this file are:
 
 ---------------
 ### Game 
-This class is our main class for the game, and he operates as our Model part of the MVC design pattern. </br>
+This class is our main class for the game, and it operates as our Model part of the MVC design pattern. </br>
 In this class, we hold the graph that we do all the calculations on and also the list of pokemon currently in the game. </br>
 
-It has one main function - setPokemonsEdges, this function goes on every pokemon in the list we have and sets each edge from None to the correct one in the graph, using the StraightLineFormula class.
+It has one main function - setPokemonsEdges(), this function goes on every pokemon in the list we have and sets each edge from None to the correct one in the graph, using the StraightLineFormula class.
 
 ----------------
+### GUI
+This file is our View file as part of the MVC design pattern. </br>
+In this file, we display the game. </br> 
+The function in this file are:
+
+
