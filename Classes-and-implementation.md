@@ -24,7 +24,7 @@ We took the graph implementation from our previous assignment, so you can read a
 1. tests - the directory of the previous project's tests. 
 2. rest of the previous project's files. 
 
-`Ex4_Server_v0.0.jar` - jar file of the server (received as part of the project).
+`Ex4_Server_v0.0.jar` - jar file of the server (received as part of the project's files).
 
 `results.csv` - CSV file we created for the results of our project for each level. 
 
@@ -77,5 +77,12 @@ It has one main function - setPokemonsEdges(), this function goes on every pokem
 This file is our View file as part of the MVC design pattern. </br>
 In this file, we display the game. </br> 
 The function in this file are:
+* scale - this function defines the scale of the screen.
+* my_scale - this function decorates the scale with the values it gets.
 
+In the rest of the file, we build the display screen and use the algorithm we built to display the game. 
+----------------
+### client
+This class is the class we use to communicate with the server.
 
+We received this class as part of the project's files, you can read more about it [here](https://github.com/LiorBreitman8234/Ex4_oop/blob/master/Client/client.py).
